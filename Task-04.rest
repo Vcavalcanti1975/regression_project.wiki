@@ -1,0 +1,2 @@
+Do a correlation analysis to see which factors are most highly correlated with cancer incidence rate (and which are correlated with each other!)
+
